@@ -1,0 +1,18 @@
+# Dependencies (NEVER upload these)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment Variables (Secrets like MongoDB URIs)
+.env
+.env.local
+
+# Build folders
+dist/
+build/
+.vercel
+
+# Editor/OS junk
+.DS_Store
+Thumbs.db
+.vscode/
