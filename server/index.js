@@ -30,3 +30,5 @@ if (process.env.NODE_ENV === 'production') {
 app.listen(PORT, () => {
   console.log(`[INTELSENTINEL] Server running on port ${PORT}`);
 });
+// At the end of your main server file (e.g., server/index.js)
+module.exports = app;
